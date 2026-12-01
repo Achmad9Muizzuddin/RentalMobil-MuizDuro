@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Mobil - Formulir Peminjaman</title>
+  <link rel="icon" type="image/svg+xml" href="gambar/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <main>
+    <div class="container">
+      <h1>Formulir Peminjaman</h1>
+      <p class="muted" style="margin-bottom:20px">Pilih tanggal sewa. Data dirimu diambil dari menu Pengaturan Data.</p>
+
+      <div class="panel" id="ringkasan">
+        <p class="muted">Memuat data mobil...</p>
+      </div>
+
+      <div class="panel" id="data-diri" hidden></div>
+
+      <form class="panel" id="form-peminjam" hidden>
+        <div id="notif" class="notif" hidden></div>
+
+        <div class="form-grid">
+          <div>
+            <label for="tgl_pinjam">Tanggal Pinjam</label>
+            <input type="date" id="tgl_pinjam" name="tgl_pinjam" required>
+          </div>
+          <div>
+            <label for="tgl_kembali">Tanggal Kembali</label>
+            <input type="date" id="tgl_kembali" name="tgl_kembali" required>
+          </div>
+        </div>
+
+        <div class="form-aksi">
+          <button type="submit" class="btn">Lanjutkan</button>
+          <a class="btn btn-outline" href="mobil.html">Batal</a>
+          <span class="estimasi" id="estimasi"></span>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer id="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/form.js"></script>
+</body>
+</html>

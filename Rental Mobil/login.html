@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Mobil - Masuk</title>
+  <link rel="icon" type="image/svg+xml" href="gambar/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <main>
+    <div class="container">
+      <div class="auth-wrap">
+        <section class="panel">
+          <div class="tab-bar">
+            <button type="button" class="tab active" data-tab="masuk">Masuk</button>
+            <button type="button" class="tab" data-tab="daftar">Daftar</button>
+          </div>
+
+          <div id="notif" class="notif" hidden></div>
+
+          <form id="form-masuk">
+            <label for="masuk-email">Email</label>
+            <input type="email" id="masuk-email" autocomplete="email" required>
+            <label for="masuk-password" class="jarak">Password</label>
+            <input type="password" id="masuk-password" autocomplete="current-password" required>
+            <div class="form-aksi">
+              <button type="submit" class="btn">Masuk</button>
+            </div>
+          </form>
+
+          <form id="form-daftar" hidden>
+            <label for="daftar-email">Email</label>
+            <input type="email" id="daftar-email" autocomplete="email" required>
+            <label for="daftar-password" class="jarak">Password (min. 6 karakter)</label>
+            <input type="password" id="daftar-password" autocomplete="new-password" minlength="6" required>
+            <label for="daftar-password2" class="jarak">Ulangi Password</label>
+            <input type="password" id="daftar-password2" autocomplete="new-password" minlength="6" required>
+            <div class="form-aksi">
+              <button type="submit" class="btn">Buat Akun</button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="panel demo-box">
+          <h2>Akun Demo</h2>
+          <p class="muted" style="margin-bottom:12px">Klik tombol untuk mengisi form login otomatis.</p>
+
+          <div class="demo-item">
+            <div>
+              <strong>User</strong>
+              <div class="muted">user@demo.com</div>
+              <div class="muted">Password: user123</div>
+            </div>
+            <button type="button" class="btn btn-sm btn-outline" data-demo="user">Isi otomatis</button>
+          </div>
+
+          <div class="demo-item">
+            <div>
+              <strong>Admin</strong>
+              <div class="muted">admin@demo.com</div>
+              <div class="muted">Password: admin123</div>
+            </div>
+            <button type="button" class="btn btn-sm btn-outline" data-demo="admin">Isi otomatis</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

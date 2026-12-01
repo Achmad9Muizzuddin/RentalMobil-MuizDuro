@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Mobil - Kritik, Saran &amp; Kontak</title>
+  <link rel="icon" type="image/svg+xml" href="gambar/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+
+  <main>
+    <div class="container">
+      <h1>Kritik, Saran &amp; Kontak Kami</h1>
+      <p class="muted" style="margin-bottom:20px">Masukanmu membantu kami menjadi lebih baik.</p>
+
+      <div class="kontak-grid">
+        <section class="panel">
+          <h2>Kritik &amp; Saran</h2>
+          <div id="notif" class="notif" hidden></div>
+          <form id="form-kritik">
+            <label for="isi_pesan">Pesan</label>
+            <textarea id="isi_pesan" name="isi_pesan" placeholder="Tulis kritik atau saran kamu di sini..." required></textarea>
+            <div class="form-aksi">
+              <button type="submit" class="btn">Kirim</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel">
+          <h2>Kontak Kami</h2>
+          <!-- Ganti dengan data kontak asli -->
+          <ul class="daftar-kontak">
+            <li>📍 Jl. Blimbing Indah 1</li>
+            <li>📞 <a href="https://wa.me/6285196916245" target="_blank" rel="noopener">0851-9691-6245 (WhatsApp)</a></li>
+            <li>✉️ info@rentalmobil.example</li>
+            <li>🕗 Setiap hari, 08.00 – 20.00</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer"></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/supabase.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/kontak.js"></script>
+</body>
+</html>
